@@ -7,7 +7,7 @@ To do level contribution into this project you have to install these application
 3) [Unity 2020.3.17](https://unity3d.com/get-unity/download/archive)
 
 After installation open GitHub Desktop and clone project repository `nearestneighbor/maskbearer` after that add downloaded folder into Unity Hub and open the project.  
-After first startup go to `File`/`Scene Autoload`/`Load Master On Play`.
+After first startup go to `File`/`Scene Autoload`/`Load Master On Play`. Then select `Assets/Game/Scenes/Launcher` as the master scene.
 
 That's all! Now you can create you own levels. If you have any questions, you are welcome on our [Discord](https://discord.com/invite/46MAskytvx). 
 
